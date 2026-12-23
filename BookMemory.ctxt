@@ -1,0 +1,17 @@
+#BlueJ class context
+comment0.target=BookMemory
+comment1.params=
+comment1.target=BookMemory()
+comment2.params=
+comment2.target=void\ act()
+comment3.params=
+comment3.target=boolean\ isAnimating()
+comment4.params=
+comment4.target=void\ startAnimation()
+comment5.params=
+comment5.target=void\ drawClosedBook()
+comment6.params=frame
+comment6.target=void\ drawOpenBook(int)
+comment7.params=
+comment7.target=void\ finishCollection()
+numComments=8

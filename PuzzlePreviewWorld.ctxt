@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=PuzzlePreviewWorld
+comment1.params=
+comment1.target=PuzzlePreviewWorld()
+comment2.params=memoryType\ puzzleX\ puzzleY
+comment2.target=void\ addPieceInSlot(int,\ int,\ int)
+numComments=3

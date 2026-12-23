@@ -1,0 +1,8 @@
+#BlueJ class context
+comment0.target=MagicAtmosphere
+comment0.text=\r\n\ A\ full-screen\ transparent\ layer\ that\ holds\ the\ "air"\ of\ Becoming\ Myself\:\r\n\ \ \ -\ slowly\ drifting\ golden\ particles\r\n\ \ \ -\ a\ soft\ dark\ tint\ that\ fades\ in\ while\ a\ memory\ is\ being\ revisited\r\n\ \ \ \ \ (so\ the\ glowing\ bubble\ and\ the\ tree\ stand\ out)\r\n
+comment1.params=
+comment1.target=MagicAtmosphere()
+comment2.params=
+comment2.target=void\ act()
+numComments=3

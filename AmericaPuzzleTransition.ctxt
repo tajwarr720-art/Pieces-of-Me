@@ -1,0 +1,26 @@
+#BlueJ class context
+comment0.target=AmericaPuzzleTransition
+comment0.text=\r\n\ Plays\ after\ the\ player\ collects\ all\ five\ America\ memories.\r\n\r\n\ Stages\:\r\n\ \ \ 0\ \ waiting\ for\ the\ fifth\ America\ memory\r\n\ \ \ 1\ \ let\ the\ player\ read\ "Memory\ collected\!\ 5/5"\r\n\ \ \ 2\ \ first\ dialogue\r\n\ \ \ 3\ \ show\ the\ master\ puzzle,\ fly\ in\ the\ five\ America\ pieces\r\n\ \ \ 4\ \ hold\ the\ completed\ puzzle,\ second\ dialogue\r\n\ \ \ 5\ \ golden\ flash\ plays;\ when\ the\ screen\ is\ solid\ gold,\ swap\ the\ scene\r\n\ \ \ 6\ \ wait\ for\ the\ flash\ to\ fade\ away\r\n\ \ \ 7\ \ final\ dialogue,\ then\ give\ control\ back\ to\ the\ player\r\n\r\n\ This\ actor's\ own\ image\ is\ a\ dark\ full-screen\ layer\ that\ dims\ the\ campus\r\n\ behind\ the\ puzzle.\r\n
+comment1.params=
+comment1.target=AmericaPuzzleTransition()
+comment10.params=line1\ line2
+comment10.target=void\ showDialogue(java.lang.String,\ java.lang.String)
+comment11.params=
+comment11.target=void\ hideDialogue()
+comment2.params=
+comment2.target=void\ act()
+comment3.params=
+comment3.target=void\ startPuzzle()
+comment4.params=
+comment4.target=boolean\ movePieces()
+comment5.params=
+comment5.target=void\ startFlash()
+comment6.params=
+comment6.target=void\ revealPortal()
+comment7.params=
+comment7.target=void\ finishTransition()
+comment8.params=amount
+comment8.target=void\ setDim(int)
+comment9.params=actor
+comment9.target=void\ removeFromWorld(greenfoot.Actor)
+numComments=12

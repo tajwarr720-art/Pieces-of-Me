@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=BackyardWorld
+comment1.params=
+comment1.target=BackyardWorld()
+comment2.params=
+comment2.target=void\ drawBackyard()
+comment3.params=bg
+comment3.target=void\ drawExitLight(greenfoot.GreenfootImage)
+comment4.params=bg\ x\ y
+comment4.target=void\ drawTree(greenfoot.GreenfootImage,\ int,\ int)
+numComments=5

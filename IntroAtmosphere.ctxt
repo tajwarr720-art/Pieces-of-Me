@@ -1,0 +1,20 @@
+#BlueJ class context
+comment0.target=IntroAtmosphere
+comment0.text=\r\n\ IntroAtmosphere\ -\ the\ moving\ "air"\ of\ the\ title\ screen.\r\n\r\n\ A\ full-screen\ transparent\ layer\ that\ draws\:\r\n\ \ \ -\ twinkling\ stars\ in\ the\ sky\r\n\ \ \ -\ a\ soft\ pulsing\ glow\ where\ the\ two\ hillsides\ meet\r\n\ \ \ -\ TEN\ dim\ memory\ orbs\:\ five\ green\ on\ the\ left\ (Bangladesh\ side)\ and\r\n\ \ \ \ \ five\ blue\ on\ the\ right\ (America\ side).\ They\ match\ the\ ten\ memories\r\n\ \ \ \ \ the\ player\ will\ collect,\ but\ they\ only\ drift\ here.\ Nothing\ is\ collected.\r\n\ \ \ -\ slowly\ rising\ golden\ dust\r\n\r\n\ It\ only\ DRAWS.\ It\ never\ touches\ GameProgress\ or\ any\ other\ class.\r\n
+comment1.params=
+comment1.target=IntroAtmosphere()
+comment2.params=
+comment2.target=void\ act()
+comment3.params=
+comment3.target=void\ drawHorizonGlow()
+comment4.params=
+comment4.target=void\ drawStars()
+comment5.params=reveal
+comment5.target=void\ drawOrbs(double)
+comment6.params=reveal
+comment6.target=void\ drawDust(double)
+comment7.params=v
+comment7.target=double\ clamp01(double)
+comment8.params=value
+comment8.target=int\ alphaOf(double)
+numComments=9

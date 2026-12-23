@@ -1,0 +1,21 @@
+#BlueJ class context
+comment0.target=ComputerMemory
+comment1.params=
+comment1.target=ComputerMemory()
+comment2.params=
+comment2.target=void\ act()
+comment3.params=
+comment3.target=boolean\ isPlaying()
+comment4.params=
+comment4.target=void\ turnOn()
+comment5.params=
+comment5.target=void\ finishMemory()
+comment6.params=
+comment6.target=void\ drawIdleScreen()
+comment7.params=
+comment7.target=void\ drawLoadingScreen()
+comment8.params=
+comment8.target=void\ drawRobloxMemory()
+comment9.params=image\ x\ y\ skin\ shirt
+comment9.target=void\ drawBlockCharacter(greenfoot.GreenfootImage,\ int,\ int,\ greenfoot.Color,\ greenfoot.Color)
+numComments=10

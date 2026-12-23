@@ -1,0 +1,23 @@
+#BlueJ class context
+comment0.target=AmericaTV
+comment1.params=
+comment1.target=AmericaTV()
+comment10.params=image\ x\ y
+comment10.target=void\ drawTrophy(greenfoot.GreenfootImage,\ int,\ int)
+comment2.params=
+comment2.target=void\ act()
+comment3.params=
+comment3.target=boolean\ isPlaying()
+comment4.params=
+comment4.target=void\ turnOn()
+comment5.params=
+comment5.target=void\ turnOff()
+comment6.params=
+comment6.target=void\ drawOffScreen()
+comment7.params=
+comment7.target=void\ drawWhiteScreen()
+comment8.params=
+comment8.target=void\ drawCelebration()
+comment9.params=image
+comment9.target=void\ drawMessi(greenfoot.GreenfootImage)
+numComments=11

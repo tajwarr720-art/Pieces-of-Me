@@ -1,0 +1,23 @@
+#BlueJ class context
+comment0.target=ComicBookMemory
+comment1.params=
+comment1.target=ComicBookMemory()
+comment10.params=
+comment10.target=void\ finishAnimation()
+comment2.params=
+comment2.target=boolean\ isAnimating()
+comment3.params=
+comment3.target=void\ startAnimation()
+comment4.params=
+comment4.target=void\ act()
+comment5.params=
+comment5.target=void\ drawAnimation()
+comment6.params=image\ x\ y\ open
+comment6.target=void\ drawBook(greenfoot.GreenfootImage,\ int,\ int,\ boolean)
+comment7.params=image
+comment7.target=void\ drawProjection(greenfoot.GreenfootImage)
+comment8.params=image
+comment8.target=void\ drawCity(greenfoot.GreenfootImage)
+comment9.params=image\ x\ y\ progress
+comment9.target=void\ drawSpiderMan(greenfoot.GreenfootImage,\ int,\ int,\ int)
+numComments=11

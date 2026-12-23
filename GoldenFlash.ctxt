@@ -1,0 +1,18 @@
+#BlueJ class context
+comment0.target=GoldenFlash
+comment0.text=\r\n\ Full-screen\ golden\ flash.\r\n\r\n\ Timeline\ (about\ 60\ frames\ per\ second)\:\r\n\ \ \ A.\ concentrated\ glow\ appears\ and\ grows\r\n\ \ \ B.\ three\ pulses\ (the\ whole\ screen\ brightens\ at\ each\ peak)\r\n\ \ \ C.\ the\ light\ expands\ until\ the\ screen\ is\ completely\ gold\r\n\ \ \ D.\ brief\ hold,\ then\ the\ light\ fades\ away\r\n\r\n\ AmericaPuzzleTransition\ asks\ isFullyCovered()\ so\ it\ can\ swap\ the\ scene\r\n\ while\ the\ screen\ is\ solid\ gold,\ and\ isFinished()\ to\ know\ when\ it\ is\ over.\r\n
+comment1.params=
+comment1.target=GoldenFlash()
+comment2.params=
+comment2.target=boolean\ isFullyCovered()
+comment3.params=
+comment3.target=boolean\ isFinished()
+comment4.params=
+comment4.target=void\ act()
+comment5.params=radius\ intensity\ wash\ rays
+comment5.target=void\ drawFrame(int,\ double,\ double,\ double)
+comment6.params=p
+comment6.target=double\ easeOut(double)
+comment7.params=value
+comment7.target=int\ alphaOf(double)
+numComments=8

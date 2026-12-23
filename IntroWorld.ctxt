@@ -1,0 +1,26 @@
+#BlueJ class context
+comment0.target=IntroWorld
+comment0.text=\r\n\ IntroWorld\ -\ the\ opening\ title\ screen\ of\ "Pieces\ of\ Me".\r\n\r\n\ "Two\ halves,\ one\ sky"\:\ emerald\ hills\ (Bangladesh)\ on\ the\ left,\ teal-blue\r\n\ hills\ (America)\ on\ the\ right,\ meeting\ under\ one\ twilight\ sky.\r\n\r\n\ This\ class\ only\ draws\ the\ STILL\ scenery\ (sky,\ hills,\ glow,\ vignette)\ once,\r\n\ and\ listens\ for\ ENTER.\ Everything\ that\ moves\ is\ done\ by\ two\ helper\ actors\:\r\n\ \ \ -\ IntroAtmosphere\ \:\ twinkling\ stars,\ the\ ten\ drifting\ memory\ orbs,\ golden\ dust\r\n\ \ \ -\ IntroTitle\ \ \ \ \ \ \:\ the\ title,\ subtitle,\ frame,\ start\ prompt\ and\ the\ fade\ in/out\r\n\r\n\ Pressing\ ENTER\ starts\ the\ transition.\ When\ it\ finishes,\ the\ game\ starts\r\n\ with\ new\ MyWorld(),\ exactly\ like\ before.\r\n
+comment1.params=
+comment1.target=IntroWorld()
+comment10.params=t
+comment10.target=double\ smooth(double)
+comment11.params=a\ b\ t
+comment11.target=greenfoot.Color\ mix(greenfoot.Color,\ greenfoot.Color,\ double)
+comment2.params=
+comment2.target=void\ act()
+comment3.params=
+comment3.target=greenfoot.GreenfootImage\ drawScenery()
+comment4.params=bg
+comment4.target=void\ drawSky(greenfoot.GreenfootImage)
+comment5.params=bg
+comment5.target=void\ drawHorizonGlow(greenfoot.GreenfootImage)
+comment6.params=bg
+comment6.target=void\ drawHills(greenfoot.GreenfootImage)
+comment7.params=bg\ baseY\ amp1\ freq1\ phase1\ amp2\ freq2\ phase2\ valleyDepth\ leftColor\ rightColor\ haze\ rimLight
+comment7.target=void\ drawHillLayer(greenfoot.GreenfootImage,\ int,\ double,\ double,\ double,\ double,\ double,\ double,\ double,\ greenfoot.Color,\ greenfoot.Color,\ double,\ boolean)
+comment8.params=bg
+comment8.target=void\ drawGroundShade(greenfoot.GreenfootImage)
+comment9.params=bg
+comment9.target=void\ drawVignette(greenfoot.GreenfootImage)
+numComments=12

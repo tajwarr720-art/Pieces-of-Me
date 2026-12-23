@@ -1,0 +1,21 @@
+#BlueJ class context
+comment0.target=TVMemory
+comment1.params=
+comment1.target=TVMemory()
+comment2.params=
+comment2.target=void\ act()
+comment3.params=
+comment3.target=boolean\ isPlaying()
+comment4.params=
+comment4.target=void\ turnOn()
+comment5.params=
+comment5.target=void\ drawWhiteScreen()
+comment6.params=
+comment6.target=void\ drawOffScreen()
+comment7.params=
+comment7.target=void\ drawMatchScreen()
+comment8.params=image
+comment8.target=void\ drawFootballer(greenfoot.GreenfootImage)
+comment9.params=
+comment9.target=void\ turnOff()
+numComments=10

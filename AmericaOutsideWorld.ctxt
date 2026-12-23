@@ -1,0 +1,17 @@
+#BlueJ class context
+comment0.target=AmericaOutsideWorld
+comment1.params=
+comment1.target=AmericaOutsideWorld()
+comment2.params=
+comment2.target=void\ drawOutsideWorld()
+comment3.params=bg\ x\ y\ w\ h
+comment3.target=void\ drawHouse(greenfoot.GreenfootImage,\ int,\ int,\ int,\ int)
+comment4.params=bg\ x\ y
+comment4.target=void\ drawTree(greenfoot.GreenfootImage,\ int,\ int)
+comment5.params=bg\ x\ y
+comment5.target=void\ drawStreetLight(greenfoot.GreenfootImage,\ int,\ int)
+comment6.params=bg
+comment6.target=void\ drawMosqueDirectionLight(greenfoot.GreenfootImage)
+comment7.params=bg
+comment7.target=void\ drawBedroomEntrance(greenfoot.GreenfootImage)
+numComments=8
