@@ -1,35 +1,49 @@
 # Pieces of Me
 
-A Java-based Greenfoot game exploring personal memories, identity, and experiences through three interactive worlds.
+A Java-based Greenfoot game that explores personal memories, identity, and experiences through three interactive worlds.
+
+![Pieces of Me intro](pieces-of-me-intro.png)
 
 ## About the Project
 
-*Pieces of Me* is a personal storytelling game that explores how childhood experiences, memories, and important moments shape who we become. Players explore interactive environments representing different stages of my life and discover the connections between my past and present.
+Pieces of Me is a personal storytelling game about how childhood experiences and important moments shape who we become. Players explore pixel-art worlds based on different stages of my life and collect memories that connect my past and present.
 
 ## The Three Worlds
 
-- **Bangladesh – Childhood:** Explore memories from my childhood in Bangladesh, including family life, football, learning, and other meaningful experiences.
-- **America – Present Life:** Discover experiences from my life in America, including friendships, school, family, and personal interests.
-- **The Combined World:** Explore a world that brings elements of Bangladesh and America together, representing how both places have shaped my identity.
+- **Bangladesh (Childhood):** Memories of family life, football, learning, and other meaningful moments from my childhood.
+- **America (Present Life):** Memories of friendships, school, family, and personal interests from my life in America.
+- **Becoming Myself:** A world that brings Bangladesh and America together, showing how both places shaped my identity.
 
-## Key Features
+## Screenshots
 
-- Three interactive worlds based on personal experiences.
-- Collectible memories that reveal parts of the story.
-- Puzzle progression that unlocks new areas.
-- Custom environments and visual elements.
-- Background music and sound effects.
+### Bangladesh
+![Bangladesh world](pieces-of-me-bangladesh.png)
 
-## Technologies Used
+### America
+![America world](pieces-of-me-america.png)
 
-- Java
-- Greenfoot
+### Becoming Myself
+![Becoming Myself world](pieces-of-me-becoming-myself.png)
+
+## Features
+
+- Three interactive worlds
+- Collectible memories that reveal the story
+- Puzzle progression that unlocks new areas
+- Custom environments, animated scenes, music, and sound effects
+
+## Controls
+
+- Move: W, A, S, D or the arrow keys
+- Interact with objects: E
+- Interact with screens and text: mouse click
 
 ## How to Run
 
-1. Download or clone this repository.
-2. Open the project folder in Greenfoot.
-3. Open the scenario and click **Run** to start the game.
+1. Install Greenfoot (free) from greenfoot.org.
+2. Download or clone this repository.
+3. Open `project.greenfoot` in Greenfoot.
+4. Click Run.
 
 ## Music Credits
 
